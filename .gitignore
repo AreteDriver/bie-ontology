@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+
+# BIE strategy/internal docs — sensitive docs live in private sibling repo (~/projects/bie).
+# Default-deny BIE_*.md + architectural spec in specs/, explicit allow-list for the
+# customer-facing copy artifacts.
+docs/specs/BIE_*.md
+docs/specs/LEGAL_AUTHORITY_DATA_MODEL.md
+docs/specs/BEHAVIORAL_INTEL_ENGINE_SPEC.md
+!docs/specs/BIE_PRICING_COPY.md
+!docs/specs/BIE_TRUST_PAGE.md

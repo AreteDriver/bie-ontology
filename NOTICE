@@ -1,0 +1,26 @@
+bie-ontology
+Copyright 2026 ARETE / AreteDriver
+
+This product includes software developed by ARETE / AreteDriver (https://github.com/AreteDriver).
+
+Licensed under the Apache License, Version 2.0.
+
+CIVIL-LIBERTIES NOTICE
+======================
+This package implements behavioral risk scoring with statutory and ethical carve-outs
+that protect:
+
+  - Concerted activity under the National Labor Relations Act §7
+  - Whistleblower reports under SOX, Dodd-Frank, and state statutes
+  - Protected absences (FMLA, ADA accommodations, religious observance, USERRA,
+    jury duty, voting time)
+  - Off-duty lawful conduct (NY Labor Law §201-d, CA Labor Code §96(k),
+    CO §24-34-402.5, and similar state statutes)
+  - Race, religion, ethnicity, national origin, biometric identifiers
+    (with explicit BIPA-state exclusion)
+
+These carve-outs are NOT optional features. Removing or weakening them in derivative
+works may violate federal labor law, state civil rights law, and the Apache License's
+attribution requirement (Section 4(c)). Derivative works MUST preserve carve-out
+enforcement and prominently document any expansion of carve-outs to additional
+jurisdictions.
