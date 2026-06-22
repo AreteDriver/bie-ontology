@@ -27,3 +27,15 @@ docs/specs/LEGAL_AUTHORITY_DATA_MODEL.md
 docs/specs/BEHAVIORAL_INTEL_ENGINE_SPEC.md
 !docs/specs/BIE_PRICING_COPY.md
 !docs/specs/BIE_TRUST_PAGE.md
+
+# Security: prevent secret files from being committed
+.env
+.env.local
+.envrc
+*.pem
+*.key
+id_rsa*
+id_ecdsa*
+id_ed25519*
+*.p12
+secrets.json
