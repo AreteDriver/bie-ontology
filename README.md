@@ -88,7 +88,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). PRs that weaken or remove carve-outs wil
 
 ## Status
 
-Pre-release. API may change. Production use should pin to a specific version.
+Pre-release. API may change. Production use should pin to a specific version. Last verified 2026-07-22.
 
 ## Maintainer
 
